@@ -73,7 +73,16 @@ Welcome to my GitHub profile! I'm a developer interested in building modern appl
 
 ---
 
-### 🤝 Let's Connect!
+## 🤝 Let's Connect!
+
+<p align="left">
+  <a href="mailto:fajamal997@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/amal-fajraoui-4a3575320/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
 Thanks for visiting my profile! Feel free to explore my repositories and projects.
 
